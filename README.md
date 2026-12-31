@@ -1,5 +1,7 @@
 # Yoga & Fitness Dashboard
 
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+
 Template dashboard yoga dan kebugaran responsif dengan HTML, Tailwind CSS, dan JavaScript vanilla. Pengunjung bisa mencoba enam menu tanpa akun: Dashboard, Schedule, Yoga, Meals, Chat, dan Profile.
 
 **[Buka demo di GitHub Pages](https://laluarifta.github.io/yoga_fitness_dashboard_app-/)**
